@@ -1,0 +1,15 @@
+{
+  "name": "api-productos",
+  "version": "1.0.0",
+  "description": "API REST de productos con Node.js y Express (Práctica 11)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Jordan Jarely Vera Lopez",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

@@ -15,7 +15,7 @@
 
 | Carpeta | Descripción |
 |---|---|
-| `vera/clase10-mi-primer-backend` | Primer servidor con Node.js y Express que responde a una petición GET con un mensaje en JSON. |
+
 | `vera/clase11-api-productos` | API REST de productos con operaciones CRUD (GET, POST, PUT, DELETE) y una página web que la consume con `fetch`. |
 
 ## Cómo ejecutar los proyectos (Node.js)
